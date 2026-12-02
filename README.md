@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -105,12 +104,18 @@ body {
 ===================================================== */
 
 .hero {
+ height: 650px;
  min-height: 650px;
+
  position: relative;
+
  display: flex;
  align-items: center;
+
  padding: 80px 5vw;
+
  overflow: hidden;
+
  background: #e9e6df;
 }
 
@@ -121,10 +126,14 @@ body {
  background-image: url("https://cdn.prod.website-files.com/696094c1bcca97b3c9b04694/69f86b3553d2f368980a1b23_about%20us.avif");
 
  background-size: cover;
- background-position: center;
+
+ background-position: center center;
+
  background-repeat: no-repeat;
+
  z-index: 0;
- transform: scale(1.02);
+
+ transform: none;
 }
 
 .hero-overlay {
@@ -699,6 +708,11 @@ textarea {
 
  <div class="logo">
 
+  <img
+   src="https://cdn.prod.website-files.com/696094c1bcca97b3c9b04694/6960d1734b311125c16df422_dragon-mart-logo.svg"
+   alt="Dragon Mart Logo"
+   class="dragon-logo"
+  >
 
   <div class="logo-text">
 
@@ -713,6 +727,12 @@ textarea {
  </div>
 
  <div class="dubai-holding">
+
+  <img
+   src="https://raw.githubusercontent.com/DM-WR-2025/Forms/e920ce0e35791729e6d1436d01a49c8a8872395d/DUBAI%20HOLDING%20LOGO.png"
+   alt="Dubai Holding Logo"
+   class="dubai-logo"
+  >
 
  </div>
 
