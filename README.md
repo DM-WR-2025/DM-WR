@@ -104,7 +104,7 @@ body {
 ===================================================== */
 
 .hero {
- height: 650px;
+ height: 800px;
  min-height: 650px;
 
  position: relative;
